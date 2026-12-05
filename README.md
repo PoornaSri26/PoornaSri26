@@ -45,7 +45,48 @@ Portfolio: <a href="https://poornasri26.github.io/PoornaSri-Portfolio">poornasri
 
 ---
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="35" alt=""> Projects
+<img src="assets/t_about.svg" width="360" alt="About Me" />
+
+I'm a **Full-Stack Engineer** and **AI/ML enthusiast** based in **Hyderabad, India**, building scalable web applications, intelligent systems, and open-source tools.
+
+- 🎓 Strong foundation in **data structures, algorithms, and system design**
+- 🧠 Building at the intersection of **AI/ML research** and **product engineering**
+- 🎮 Exploring **gamification**, **blockchain**, and **cloud-native** architectures
+- 🌐 Portfolio: [poornasri26.github.io/PoornaSri-Portfolio](https://poornasri26.github.io/PoornaSri-Portfolio)
+
+---
+
+<img src="assets/t_skills.svg" width="360" alt="Skills and Technologies" />
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,java,solidity" alt="languages" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,svelte,tailwind,vite,html,css" alt="frontend" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,postgres,mongodb,sqlite" alt="backend" />
+
+**AI / ML**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="ai-ml" />
+
+**DevOps & Cloud**
+
+<img src="https://skillicons.dev/icons?i=docker,k8s,aws,terraform,linux,git,github" alt="devops" />
+
+**Blockchain**
+
+<img src="https://skillicons.dev/icons?i=ethereum,solidity" alt="blockchain" />
+
+`TypeScript` `JavaScript` `Python` `React` `Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `PyTorch` `Docker` `AWS` `Terraform` `Ethereum`
+
+---
+
+<img src="assets/t_projects.svg" width="360" alt="Featured Projects" />
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
@@ -60,22 +101,43 @@ Portfolio: <a href="https://poornasri26.github.io/PoornaSri-Portfolio">poornasri
 
 ---
 
-## Stack
+<img src="assets/t_focus.svg" width="360" alt="Current Focus" />
 
-`TypeScript` `JavaScript` `Python` `React` `Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `PyTorch` `Docker` `AWS` `Terraform` `Ethereum`
+- Deepening my knowledge of **Machine Learning and Deep Learning**
+- Exploring **NLP** and **Explainable AI** through research-oriented projects
+- Strengthening **system design** and **cloud-native** engineering
+- Building practical, open-source software that matters
 
 ---
 
-## Stats
+<img src="assets/t_activity.svg" width="360" alt="GitHub Activity" />
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=PoornaSri26&show_icons=true&theme=radical&hide_border=true&count_private=true&border_radius=10&title_color=FF69B4&icon_color=FF69B4&text_color=c0c0c0" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PoornaSri26&layout=compact&theme=radical&hide_border=true&border_radius=10&title_color=FF69B4&text_color=c0c0c0&langs_count=8" width="48%" />
+
+<br>
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=PoornaSri26&theme=radical&hide_border=true&border_radius=10&fire=FF69B4&currStreakLabel=FF69B4" width="48%" />
 
 <br>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=PoornaSri26&theme=react-dark&hide_border=true&radius=8&color=FF69B4&line=ff1493&point=ffffff&area=true&area_color=FF69B4" width="100%" />
+
+</div>
+
+---
+
+<img src="assets/t_connect.svg" width="360" alt="Let's Connect" />
+
+I enjoy connecting with developers, researchers, and technology enthusiasts.
+
+<div align="center">
+
+<a href="https://linkedin.com/in/poornasri26"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://twitter.com/poornasri26"><img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="mailto:poornasri26@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
